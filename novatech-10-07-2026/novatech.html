@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #f8fafc;
+            font-family: "Poppins",sans-serif;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 8%;
+            height: 80px;
+            position: sticky;
+            align-items: center;
+            background-color: white;
+        }
+        .logo{
+            color: #2563eb;
+            font-size: 2.4rem;
+            font-weight: 700;
+        }
+        .link ul{
+            display: flex;
+            gap: 35px;
+            list-style: none;
+        }
+        .link a{
+            text-decoration: none;
+            font-size: medium;
+            color: #475569;
+        }
+        .getstart{
+            padding: 12px 24px;
+            background-color: #2563eb;
+            font-weight: 500;
+            color: white;
+            border-radius: 8px;
+            border-color: white;
+            font-size: 1rem;
+        }
+        .menu{
+            font-size: xx-large;
+            font-weight: 700;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 80px;
+            min-height: 90vh ;
+            margin: auto;
+            padding: 50px 8%;
+        }
+        .first{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 25px;
+            align-items: start;
+        }
+        .hero_badge{
+            display: inline;
+            border-radius: 50px;
+            background-color:#dbeafe;
+            color: #2563eb;
+            font-size: large;
+            padding: 10px 18px;
+            font-weight: 600;
+            
+        }
+        .first h1{
+            font-size: 3.8rem;
+            font-weight: 700;
+            text-align: left;
+            
+        }
+        .para{
+            color: #64748b;
+
+        }
+        .hero-button{
+            display: flex;
+            gap: 20px;
+        }
+        .start{
+            background-color: #2563eb;
+            color: white;
+            border-radius: 8px;
+            padding: 15px 32px;
+            font-weight: 500;
+            border: 2px solid #2563eb;
+            font-size: 1rem;
+        }
+        .view{
+            background-color: white;
+            color: #2563eb;
+            border: 2px solid #2563eb;
+            border-radius: 8px;
+            padding: 15px 32px;
+            font-weight: 500;
+            font-size: 1rem;
+        }
+        .second{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .second img{
+            max-width: 500px;
+            max-height:500px;
+        }
+        .company-logo{
+            background-color: white;
+            font-size: 3rem;
+            display: flex;
+            justify-content: space-evenly;
+            color: #94a3b8;
+            height: 18vh;
+            align-items: center;
+        }
+        .service-container{
+            height: 70vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px 8%;
+        }
+        .service-container h1{
+            font-size: 2.5rem;
+        }
+        .s-inner{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 30px;
+        }
+        .services-box{
+            border:1px solid #e2e8f0;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            padding: 40px 30px;
+        }
+        .services-box i{
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: #dbeafe;
+            color: #2563eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            margin-bottom: 25px;
+            
+        }
+        .services-box h3{
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            
+        }
+        .services-box p{
+            color: #94a3b8;
+            line-height: 1.8;
+        }
+
+
+        .choose{
+            height: 70vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px 8%;
+            background-color: #ffffff;
+        }
+        .choose h2{
+            font-size: 2.5rem;
+        }
+        .choose-inner{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 30px;
+        }
+        .choose-box{
+            border:1px solid #e2e8f0;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            padding: 40px 30px;
+        }
+        .choose-box i{
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: #dbeafe;
+            color: #2563eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            margin-bottom: 25px;
+            
+        }
+        .choose-box h3{
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            
+        }
+        .choose-box p{
+            color: #94a3b8;
+            line-height: 1.8;
+        }
+
+        .pricing-container{
+            height: 70vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px 8%;
+            
+        }
+        .pricing-container h1{
+            font-size: 2.5rem;
+        }
+        .price-inner{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 30px;
+        }
+        .price-box1{
+            border:1px solid #e2e8f0;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            padding: 40px 60px;
+            align-items: center;
+        }
+        .price-box1 p{
+            color: #94a3b8;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+        .price-box1 h2{
+            color: #2563eb;
+            font-size: 3.5rem;
+            margin-bottom: 25px;
+        }
+        .price-box1 h4{
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+        }
+        .price-button1{
+            background-color: #2563eb;
+            font-size: 1rem;
+            font-weight: 500;
+            color: white;
+            border: #2563eb 1px solid;
+            border-radius: 5px;
+            padding: 15px 30px;
+            
+        }
+        .price-box2{
+            background-color: #2563eb;
+            color: white;
+        }
+        .price-button2{
+            background-color: white;
+           font-size: 1rem;
+           font-weight: 500;
+            color: #2563eb;
+            border: white 1px solid;
+            border-radius: 5px;
+            padding: 15px 30px;
+            
+        }
+        .price-box2 h2{
+            color: white;
+        }
+        .price-box2 p{
+            color: white;;
+        }
+         
+
+        .client-container{
+            height: 60vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px 8%;
+            background-color: #ffffff;
+            
+        }
+        .client-container h1{
+            font-size: 2.5rem;
+        }
+        .client-inner{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 35px;
+        }
+
+        .client-box{
+            border:1px solid #e2e8f0;
+            background-color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            padding: 40px ;
+            position: relative;
+        
+        }
+        .client-inner i{
+            position: absolute;
+            color: #2563eb;
+            font-size: 1.8rem;
+            top: 20px;
+            right: 25px;
+            opacity: .15;
+            
+        }
+        .client-box p{
+            color: #94a3b8;
+            line-height: 1.8;
+            margin-bottom: 35px;
+            padding-right: 40px;
+        }
+
+
+        .cta{
+            height: 60vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px 8%;
+            padding-bottom: 70px;
+        }
+        .cta-inner{
+            background-color: #306ef3;
+            border-radius: 25px;
+            width: 78vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding:70px 40px ;
+        }
+        .cta-inner h2{
+            color: white;
+            font-size: 2.8rem;
+            padding: 10px 20px;
+            margin-bottom: 15px;
+        }
+        .cta-inner p{
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            color: #dbeafe;
+        }
+        .cta-button{
+            background-color: white;
+            border: #2563eb 1px solid;
+            border-radius: 8px;
+            color: #2563eb;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        .footer{
+          
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0px 8%;
+            background-color: #0f172a;
+            color: white;
+            position: relative;
+            
+        }
+        .footer-grid{
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 50px;
+            padding: 80px 0;
+            padding-bottom: 150px;
+        }
+        .footer-box1{
+            display: flex;
+            flex-direction: column;
+            padding: 0px 20px;
+            
+        }
+        .footer-box2{
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .footer-box3{
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .footer-box4{
+            display: flex;
+            gap: 20px;
+        }
+        .footer-box1 p{
+            color: #cbd5e1;
+        }
+        .footer-box2 p{
+            color: #cbd5e1;
+        }
+        .footer-box3{
+            color: #cbd5e1;
+        }
+        .footer a{
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-bottom: 14px;
+        }
+        .footer-box4 i{
+            height: 50px;
+            width: 50px;
+            background-color:#1e293b ;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.1rem;
+        }
+        .footer h2{
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        .footer h3{
+            margin-bottom: 20px;
+        }
+        .footer>p{
+            width: 100%;
+            position: absolute;
+            bottom: 0px;
+            padding: 25px;
+            color: #989898;
+            text-align: center;
+            border-top: 1px solid #334155;
+        }
+        @media{}
+
+
+
+
+
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <div class="logo">NovaTech</div>
+        <div class="link">
+            <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">Pricing</a></li>
+            <li><a href="">Testimonials</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+        </div>
+        
+
+        <button class="getstart">
+            Get Started
+        </button>
+        <i class="fa-solid fa-bars menu"></i>
+    </nav>
+
+
+    <div class="container">
+
+        <div class="first">
+            <span class="hero_badge"> #1 Software Agency </span>
+            <h1>
+
+                Build Amazing Digital Products
+                That Grow Your Business.
+
+            </h1>
+            <p class="para">
+
+                We design and develop modern websites,
+                mobile apps and cloud solutions for
+                startups and enterprises.
+
+            </p>
+            <div class="hero-button">
+                <button class="start">Start Free</button>
+                <button class="view">View Services</button>
+            </div>
+        </div>
+
+        <div class="second">
+            <img src="https://cdn.pixabay.com/photo/2026/06/23/08/18/victorosondu-user-interface-10346285_1280.png" alt="image">
+        </div>
+    </div>
+
+    
+    
+    <div class="company-logo">
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-apple"></i>
+        <i class="fa-brands fa-microsoft"></i>
+        <i class="fa-brands fa-amazon"></i>
+        <i class="fa-brands fa-slack"></i>
+    </div>
+
+
+    <div class="service-container">
+        <h1>Our Services</h1>
+        <div class="s-inner">
+            <div class="services-box">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Responsive websites built using modern technologies.</p>
+            </div>
+            <div class="services-box">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <h3>Mobile Applications</h3>
+                <p>Beautiful Android and iOS applications.</p>
+            </div>
+            <div class="services-box">
+                <i class="fa-solid fa-cloud"></i>
+                <h3>Cloud Solutions</h3>
+                <p>Secure cloud infrastructure for businesses.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="choose">
+        <h2>Why Choose Us</h2>
+        <div class="choose-inner">
+            <div class="choose-box">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Fast Performance</h3>
+                <p>Optimized websites with lightning-fast speed.</p>
+            </div>
+            <div class="choose-box">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Secure</h3>
+                <p>Optimized websites with lightning-fast speed.</p>
+            </div>
+            <div class="choose-box">
+                <i class="fa-solid fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>Dedicated support team whenever you need us.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="pricing-container">
+        <h1>Pricing Plans</h1>
+        <div class="price-inner">
+            <div class="price-box1">
+                <h4>Basic</h4>
+                <h2>$29</h2>
+                <p>Perfect for individuals.</p>
+                <button class="price-button1">Choose Plan</button>
+            </div>
+            <div class="price-box1 price-box2">
+                <h4>Premimum</h4>
+                <h2>$79</h2>
+                <p>Best for growing companies.</p>
+                <button class="price-button2">Choose Plan</button>
+            </div>
+            <div class="price-box1">
+                <h4>Enterprise</h4>
+                <h2>$149</h2>
+                <p>Custom solutions.</p>
+                <button class="price-button1">Choose Plan</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="client-container">
+        <h1>What Client Say</h1>
+        <div class="client-inner">
+            <div class="client-box">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>"NovaTech transformed our online presence completely."</p>
+                <h4>John Smith</h4>
+            </div>
+            <div class="client-box">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>"Amazing quality and outstanding communication."</p>
+                <h4>Sarah Lee</h4>
+            </div>
+          
+        </div>
+    </div>
+
+
+    <div class="cta">
+        <div class="cta-inner">
+            <h2>Ready to Grow Your Business?</h2>
+            <p>Let's build something amazing together.</p>
+            <button class="cta-button">Get Started Today</button>
+        </div>
+    </div>
+
+
+    <div class="footer">
+
+        <div class="footer-grid">
+            <div class="footer-box1">
+                <h2>NovaTech </h2>
+                <p>Modern software solutions for modern businesses.</p>
+            </div>
+            <div class="footer-box2">
+                <h3>Company</h3>
+                <a href="">Home</a>
+                <a href="">Services</a>
+                <a href="">Pricing</a>
+            </div>
+            <div class="footer-box3">
+                <h3>Support</h3>
+                <a href="">Help Center</a>
+                <a href="">Privacy Policy</a>
+                <a href="">Contact</a>
+            </div>
+            <div class="footer-box4">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+
+        <p>© 2026 NovaTech. All Rights Reserved.</p>
+    
+</body>
+</html>

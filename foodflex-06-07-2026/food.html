@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <style>
+     * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f7f7f7;
+            padding-top: 90px;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            padding: 12px 8%;
+            box-shadow: 0 2px 10px rgba(0,0,0,.1);
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .box1 {
+            color: #ff6b35;
+            font-size: 2rem;
+        }
+
+        .box2 ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            font-size: large;
+            font-weight: 300;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+        }
+
+       
+        .login {
+            padding: 10px 20px;
+            background-color: white;
+            border: 2px solid #ff6b35;
+            border-radius: 5px;
+            color: #ff6b35;
+            cursor: pointer;
+        }
+
+
+
+        .register {
+            padding: 10px 20px;
+            background-color: #ff6b35;
+            border: 2px solid white;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+
+
+        .main{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+            height: 90vh;
+            padding: 80px 8%;
+
+        }
+        .front{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            text-align: center;
+            justify-content: center;
+            
+            
+        }
+        .front h2{
+            font-size: 2.4rem;
+        }
+        .front p{
+            line-height: 1.7;
+            color: #666;
+        }
+
+        .order_button{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        .order{
+            background-color: #ff6b35;
+            color: white;
+            border: 2px solid #f7f7f7;
+            border-radius: 5px;
+            padding: 15px 30px;
+            
+        }
+        .menu{
+            background-color: white;
+            color: #ff6b35;
+            border-radius: 5px;
+            padding: 15px 30px;
+            border: 2px solid #ff6b35;
+        }
+        .image img{
+            width: 100%;
+            border-radius: 20px;
+        }
+        .main_card{
+            border: 1px solid green;
+            border-radius: 5px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            padding: 0px 6.5em;
+            
+            
+        }
+        .card{
+            
+            
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            width: 100%;
+            background: white;
+            border-radius: 12px;
+        }
+        .card img{
+            max-width: 400px;
+            width: 100%;
+            border-radius: 12px;
+
+        }
+        .card_content{
+            display: flex;
+            flex-direction: column;
+            gap:12px;
+            padding: 1em;
+        }
+
+        .orderbutton button{
+            padding: 1em 1.5em;
+            background: #FF6B36;
+            color: white;
+            border-radius: 8px;
+            border: none;
+
+        }
+        .card_content h3{
+            font-weight: 800;
+            font-size: 1.5rem;
+        }
+
+        .rate{
+            display: flex;
+            justify-content: space-between;
+            font-weight: 800;
+        }
+
+
+        
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="box box1">
+            <h2>FoodFlex</h2>
+        </div>
+        <div class="box box2">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Menu</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+            
+        </div>
+        <div class="box ">
+            <button class="login">Login</button>
+            <button class="register">Register</button>
+        </div>
+    </nav>
+
+
+    <div class="main">
+        <div class="front">
+                <h2>Fresh Food Delivered To Your Door</h2>
+                <p>Enjoy delicious meals prepared by professional chefs and delivered within minutes.</p>
+            
+            <div class="order_button">
+                <button class="order">Order Now</button>
+                <button class="menu">Explore Menu</button>
+            </div>
+        </div>
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900" alt="Food">
+        </div>
+    </div>
+    <div class="main_card">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+            <div class="card_content">
+            <h3>Italian Pizza</h3>
+            <p>
+                    Loaded with fresh vegetables,
+                    mozzarella cheese and olives.
+                </p>
+               
+            <div class="rate">
+                <p>$18</p>
+                <p>4.5</p>
+            </div>
+            <div class="orderbutton">
+                <button>Order</button>
+            </div>
+            </div>
+        </div>
+        
+           
+    </div>
+    
+</body>
+</html>
